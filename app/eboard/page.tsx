@@ -89,7 +89,7 @@
       year: "Junior",
       major: "Accounting & Analytics",
       dates: "April 2026 - Present",
-      involvement: "Ella's involvement description will go here.",
+      involvement: "Hi everyone! My name is Ella Ferguson and I am a second year accounting student. I serve as the Chief of Finance for SOAR. I hope to move to the northeast post-grad and work at a large bank or accounting firm.",
       link: "https://www.linkedin.com/in/ella-ferguson-/"
     },
     {

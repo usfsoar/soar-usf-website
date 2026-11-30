@@ -253,7 +253,31 @@ const SEASONS: SeasonData[] = [
     ],
     images: [
       {
-        src: "/hero.png"
+        src: "/nsl1819 pic1.jpg",
+      },
+      {
+        src: "/nsl1819 pic2.jpg",
+      },
+      {
+        src: "/nsl1819 pic3.jpg",
+      },
+      {
+        src: "/nsl1819 pic4.jpg",
+      },
+      {
+        src: "/nsl1819 pic5.jpg",
+      },
+      {
+        src: "/nsl1819 pic6.jpg",
+      },
+      {
+        src: "/nsl1819 pic7.jpg",
+      },
+      {
+        src: "/nsl1819 pic8.jpg",
+      },
+      {
+        src: "/nsl1819 pic9.jpg",
       }
     ],
     specs: {
@@ -300,8 +324,32 @@ const SEASONS: SeasonData[] = [
     ],
     images: [
       {
-        src: "/hero.png"
+        src: "/nsl1718 pic1.jpg",
+        
       },
+      {
+        src: "/nsl1718 pic2.jpg",
+      },
+      {
+        src: "/nsl1718 pic3.jpg",
+      },
+      {
+        src: "/nsl1718 pic4.jpg",
+      },
+      {
+        src: "/nsl1718 pic5.jpg",
+      },
+      {
+        src: "/nsl1718 pic6.jpg",
+      },
+      {
+        src: "/nsl1718 pic7.jpg",
+      },
+      {
+        src: "/nsl1718 pic8.jpg",
+      },
+      
+
     ],
     specs: {
       targetApogee: "5,280 ft (1.00 Mile AGL)",

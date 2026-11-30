@@ -105,6 +105,7 @@ export default function EboardYearbook({
     "Yeldana Zhamanova": ["/yeldana1.jpg", "/yeldana2.jpg", "/yeldana3.jpg"],
     "Jacob Jenkins": ["/jacob1.jpg", "/jacob2.jpg", "/jacob3.jpg"],
     "Mandi Chesney": ["/amanda1.jpg", "/amanda2.jpg", "/amanda3.jpg"],
+    "Ella Ferguson": ["/ella1.jpg", "/ella2.jpg", "/ella3.jpg"],
   }
 
   // Define profile images for each member
