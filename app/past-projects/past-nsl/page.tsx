@@ -793,7 +793,7 @@ export default function PastNSLPage() {
 
                         {/* Image Thumbnail Selector if multiple */}
                         {hasMultipleImages && (
-                          <div className="flex gap-2 mt-2.5 overflow-x-auto pb-1">
+                          <div className="flex gap-2 mt-2.5 overflow-x-auto pb-1 [scrollbar-width:thin] [scrollbar-color:#cfc493_var(--color-zinc-800)]">
                             {season.images.map((img, imgIdx) => (
                               <button
                                 key={imgIdx}
