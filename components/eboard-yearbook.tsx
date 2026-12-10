@@ -191,6 +191,7 @@ export default function EboardYearbook({
     if (member.name === "Logan Burchfield" && imageIndex === 0) return { objectPosition: '70% 100%' }
     if (member.name === "Kha Nguyen" && imageIndex === 1) return { objectPosition: '70% 70%' }
     if (member.name === "Kha Nguyen" && imageIndex === 0) return { objectPosition: '90% 70%' }
+    if (member.name === "Zachary Tephford" && imageIndex === 1) return { objectPosition: '30% 70%' }
     if (imageIndex === 1) return { objectPosition: '50% 70%' }
     if (imageIndex === 2) return { objectPosition: '50% 70%' }
     return undefined
